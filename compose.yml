@@ -3,7 +3,7 @@ name: firmadigital
 services:
   firmadigital-servicio:
     container_name: firmadigital-servicio
-    image: samagua/firmadigital-servicio:5.2.0
+    image: samagua/firmadigital-servicio:latest
     restart: unless-stopped
     ports:
       - "8080:8080"    # HTTP port
@@ -17,7 +17,7 @@ services:
       start_period: 40s
   firmadigital-api:
     container_name: firmadigital-api
-    image: samagua/firmadigital-api:5.2.0
+    image: samagua/firmadigital-api:latest
     restart: unless-stopped
     ports:
       - "8081:8080"    # HTTP port
